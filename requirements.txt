@@ -1,0 +1,6 @@
+ultralytics>=8.2.0,<9
+PyYAML>=6.0
+rich>=13.7.0
+click>=8.1.7
+opencv-python>=4.8.0.76
+numpy>=1.26.0

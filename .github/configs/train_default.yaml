@@ -1,0 +1,5 @@
+project: runs/train
+name: exp
+imgsz: 640
+epochs: 100
+batch: 16

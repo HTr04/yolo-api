@@ -1,0 +1,49 @@
+[project]
+name = "yolo-api"
+version = "0.1.0"
+description = "YOLO training/eval/export API (Ultralytics YOLOv8) with clean CLI and repo scaffold."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11,<3.12"
+authors = [{ name = "Huy Tran", email = "noreply@example.com" }]
+keywords = ["yolo", "ultralytics", "computer-vision", "training", "export"]
+dependencies = [
+  "ultralytics>=8.2.0,<9",
+  "PyYAML>=6.0",
+  "rich>=13.7.0",
+  "click>=8.1.7",
+  "opencv-python>=4.8.0.76",
+  "numpy>=1.26.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/HTr04/yolo-api"
+
+[project.scripts]
+yolo-train = "yolo_api.cli:main_train"
+yolo-eval = "yolo_api.cli:main_eval"
+yolo-export = "yolo_api.cli:main_export"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+select = ["E","F","I","UP","B","SIM","ARG"]
+ignore = ["E501"]
+exclude = ["dist", "build", ".venv"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+exclude = "tests/"
+warn_unused_configs = true
+warn_unreachable = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+minversion = "7.4"
+addopts = "-q"
+testpaths = ["tests"]

@@ -1,0 +1,24 @@
+# Virtual env / build
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Project artifacts (kept out of Git)
+data/**
+runs/**
+models/**
+logs/**
+
+# OS junk
+.DS_Store
+Thumbs.db

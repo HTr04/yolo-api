@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=7.4
+mypy>=1.7.1
+ruff>=0.4.7
+black>=24.4.2
+pre-commit>=3.7.0
+types-PyYAML>=6.0.12
