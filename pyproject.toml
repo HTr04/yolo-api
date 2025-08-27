@@ -27,9 +27,11 @@ yolo-export = "yolo_api.cli:main_export"
 [tool.ruff]
 line-length = 100
 target-version = "py311"
+exclude = ["dist", "build", ".venv"]
+
+[tool.ruff.lint]
 select = ["E","F","I","UP","B","SIM","ARG"]
 ignore = ["E501"]
-exclude = ["dist", "build", ".venv"]
 
 [tool.black]
 line-length = 100
